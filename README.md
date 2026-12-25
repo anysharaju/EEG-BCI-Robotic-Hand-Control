@@ -1,6 +1,6 @@
-# 🧠 4-Class Motor Imagery BCI Classification
+# 4-Class Motor Imagery BCI Classification
 
-## ✨ Project Overview
+## Project Overview
 
 This project implements a **Brain-Computer Interface (BCI)** system for classifying **four distinct motor imagery (MI)** tasks based on electroencephalography (EEG) data. It serves as an exploration into **Human-Computer Interaction (HCI)** by demonstrating how mental tasks can be translated into command signals.
 
@@ -11,7 +11,7 @@ The system uses the publicly available **BCI Competition IV Dataset 2a** to clas
 3.  **Foot**
 4.  **Tongue**
 
-## 🚀 Features
+##  Features
 
 * **Dataset Handling:** Imports and concatenates multiple patient CSV files from the BCI Competition IV Dataset 2a.
 * **Feature Extraction:** Extracts both **time-domain** (Mean, Variance) and **frequency-domain** features.
